@@ -1,0 +1,10 @@
+.statusBar {
+  height: 30px;
+  background-color: #1e1e2f;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  font-size: 12px;
+}
